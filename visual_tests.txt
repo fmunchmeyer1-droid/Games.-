@@ -1,0 +1,10 @@
+test_hud (__main__.VisualTests.test_hud) ... ok
+test_invalid (__main__.VisualTests.test_invalid) ... ok
+test_inventory (__main__.VisualTests.test_inventory) ... ok
+test_map (__main__.VisualTests.test_map) ... ok
+test_step (__main__.VisualTests.test_step) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.365s
+
+OK

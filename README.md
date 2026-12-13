@@ -1,3 +1,5 @@
-# Living World – Nexus
+# Nexus 0.30.0-alpha
+Python 3 + Kivy. Run `python main.py` with Kivy installed. `python test30.py` runs new logic tests; `python rpg20.py --test` runs legacy core tests. Build with `buildozer android debug` on configured Linux. Uses separate world30.db; schema 11 migration supported by rpg30.connect. Existing source versions preserved. Direction buttons repeat discrete graph steps, not physical joystick movement. Graphics are geometric; no textures, sprites, drag/drop, minimap or animation yet. RPG21–30 are prototype modules; social/service/contract APIs not wired into GUI. No APK or Kivy runtime test.
 
-Android prototype 0.30.1-alpha. Python, SQLite and Kivy. Source integration in progress; no APK or Android runtime verification yet.
+## Android Merge 0.30.1
+Unified RPG30 controller, city/room maps, slots, search and pagination (20 entries), System page with contracts, social actions, service visits and diagnostics. Existing world30.db is retained; older databases are not automatically discovered. Back up before replacing a save. Run `python -m unittest ui_tests visual_tests test30 test_merge` and `python rpg20.py --test`. Start with `python main.py` (Kivy required). Build with `buildozer android debug` on configured Linux. No APK or graphical runtime verification in this environment. Geometry and discrete movement remain prototypes.

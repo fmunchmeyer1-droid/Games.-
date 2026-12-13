@@ -1,0 +1,12 @@
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_pages (__main__.Tests.test_pages) ... ok
+test_pause (__main__.Tests.test_pause) ... ok
+test_quest (__main__.Tests.test_quest) ... ok
+test_search (__main__.Tests.test_search) ... ok
+test_selection (__main__.Tests.test_selection) ... ok
+test_study (__main__.Tests.test_study) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.516s
+
+OK

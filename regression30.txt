@@ -1,0 +1,73 @@
+PASS seed and idempotence
+PASS five invalid entity mutations rejected
+PASS time, event, persistence and database integrity
+PASS legacy migration
+PASS day rollover and event payload
+PASS move and no-op
+PASS invalid move rollback
+PASS backup, restore and overwrite protection
+PASS migration and idempotence
+PASS synchronized home move
+PASS daily simulation and income
+PASS invalid time rejected
+PASS persistent NPC state
+PASS RPG02 migration and idempotence
+PASS adjacent movement
+PASS nonadjacent and closed shop denial
+PASS shop opening hours
+PASS locked door and private apartment
+PASS apartment relocation
+PASS persistent positions
+PASS migration and idempotence
+PASS upper floors
+PASS service hours
+PASS restricted floors
+PASS employee navigation
+PASS persistence
+PASS BLD migration and idempotence 625
+PASS insufficient funds rollback
+PASS purchase and resale
+PASS lease and rent due control
+PASS furniture location and effects
+PASS BLD persistence
+PASS agent migration and idempotence
+PASS private room navigation
+PASS locked path rejection
+PASS autonomous daily travel and paid work
+PASS bounded needs and balances
+PASS persistent agent state
+PASS invalid duration rejection
+PASS inventory migration and idempotence
+PASS consumption
+PASS equipment and storage roundtrip
+PASS local transfer and remote rejection
+PASS insufficient quantity rollback
+PASS persistence and agent compatibility
+PASS purchase
+PASS crafting and XP
+PASS equipment wear and repair
+PASS crafting rollback
+PASS sale
+PASS persistence and integrity
+PASS RPG08 quest and duplicate protection
+PASS RPG09 prerequisites and research
+PASS RPG10 snapshot
+PASS RPG11 world graph export
+PASS RPG12 integrity
+PASS RPG13 reputation bounds
+PASS RPG14 daily events
+PASS RPG15 persistence
+PASS migration and registry
+PASS expanded quest
+PASS specialization and research
+PASS membership
+PASS market quote and coordinates
+PASS 48-hour simulation (2.64s)
+PASS backup and reopen
+PASS RPG20 migration and catalog
+PASS production
+PASS logistics
+PASS health
+PASS education
+PASS renovation
+PASS pause and persistence

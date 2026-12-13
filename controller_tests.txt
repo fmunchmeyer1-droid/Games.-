@@ -1,0 +1,6 @@
+PASS RPG20 initialization
+PASS view
+PASS pause
+PASS tick
+PASS study
+PASS persistence

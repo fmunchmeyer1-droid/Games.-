@@ -1,0 +1,28 @@
+test_invalid (ui_tests.Tests.test_invalid) ... ok
+test_pages (ui_tests.Tests.test_pages) ... ok
+test_pause (ui_tests.Tests.test_pause) ... ok
+test_quest (ui_tests.Tests.test_quest) ... ok
+test_search (ui_tests.Tests.test_search) ... ok
+test_selection (ui_tests.Tests.test_selection) ... ok
+test_study (ui_tests.Tests.test_study) ... ok
+test_hud (visual_tests.VisualTests.test_hud) ... ok
+test_invalid (visual_tests.VisualTests.test_invalid) ... ok
+test_inventory (visual_tests.VisualTests.test_inventory) ... ok
+test_map (visual_tests.VisualTests.test_map) ... ok
+test_step (visual_tests.VisualTests.test_step) ... ok
+test_achievement (test30.Tests.test_achievement) ... ok
+test_contract (test30.Tests.test_contract) ... ok
+test_denial (test30.Tests.test_denial) ... ok
+test_migration (test30.Tests.test_migration) ... ok
+test_move (test30.Tests.test_move) ... ok
+test_pause (test30.Tests.test_pause) ... ok
+test_tick (test30.Tests.test_tick) ... ok
+test_contract (test_merge.Merge.test_contract) ... ok
+test_pages (test_merge.Merge.test_pages) ... ok
+test_pagination (test_merge.Merge.test_pagination) ... ok
+test_persistence (test_merge.Merge.test_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.037s
+
+OK

@@ -1,0 +1,12 @@
+test_achievement (__main__.Tests.test_achievement) ... ok
+test_contract (__main__.Tests.test_contract) ... ok
+test_denial (__main__.Tests.test_denial) ... ok
+test_migration (__main__.Tests.test_migration) ... ok
+test_move (__main__.Tests.test_move) ... ok
+test_pause (__main__.Tests.test_pause) ... ok
+test_tick (__main__.Tests.test_tick) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.597s
+
+OK
